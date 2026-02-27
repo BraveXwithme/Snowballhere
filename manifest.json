@@ -1,0 +1,25 @@
+{
+  "name": "Snowball - 记账本",
+  "short_name": "Snowball",
+  "description": "比熊陪你记账",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9FB",
+  "theme_color": "#FFD4E5",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "https://s41.ax1x.com/2026/02/26/pZx6cNT.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://s41.ax1x.com/2026/02/26/pZx6cNT.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
